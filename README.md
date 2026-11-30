@@ -9,7 +9,7 @@ ninguém sabe quem roda as máquinas. só que elas não param.
 
 $ ls ~/arsenal
 turno  dev-diario  economia-ultra  maratona  perfeicao  memoria-sessao
-code-omega  apex  token-saver  web-design  sales-engine  ...
+code-omega  apex  token-saver  web-design  cena  sales-engine  ...
 
 $ ./medir --leitura nota_70kb.md
 antes .......... 250.000 tokens
@@ -40,6 +40,7 @@ $ ./pulso
 | `memoria-sessao` | lembra do que foi dito na sessão passada. |
 | `code-omega` | programa de ponta a ponta com checkpoint e evidência. |
 | `web-design` | site nível agência, sem cara de template. |
+| `cena` | site com uma foto grande como protagonista. primeira versão. |
 
 ### `> regras`
 
