@@ -1,39 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <!-- Banner que se monta em código: terminal digita, o operador encapuzado é desenhado linha a linha, o nome aparece com glitch. Ciclo de 14 s. -->
   <defs>
-    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#00ff9c" stop-opacity="0"/>
-      <stop offset="1" stop-color="#00ff9c" stop-opacity=".9"/>
-    </linearGradient>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="4" height="2" fill="#000" opacity=".35"/>
-    </pattern>
-    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <clipPath id="tela"><rect width="1200" height="300" rx="10"/></clipPath>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".35"/></pattern>
+    <pattern id="grade" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0b2a1e" stroke-width="1"/></pattern>
+    <filter id="brilho"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <radialGradient id="luz" cx=".78" cy=".55" r=".45"><stop offset="0" stop-color="#00ff9c" stop-opacity=".18"/><stop offset="1" stop-color="#00ff9c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="corpo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1a14"/><stop offset="1" stop-color="#020403"/></linearGradient>
+    <clipPath id="tela"><rect width="1200" height="400" rx="12"/></clipPath>
+    <clipPath id="digita1"><rect x="40" y="40" height="30" width="0"><animate attributeName="width" values="0;0;520;520" keyTimes="0;.02;.12;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="digita2"><rect x="40" y="70" height="30" width="0"><animate attributeName="width" values="0;0;520;520" keyTimes="0;.12;.2;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="digita3"><rect x="40" y="100" height="30" width="0"><animate attributeName="width" values="0;0;520;520" keyTimes="0;.2;.28;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="digita4"><rect x="40" y="130" height="30" width="0"><animate attributeName="width" values="0;0;520;520" keyTimes="0;.28;.36;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="digita5"><rect x="40" y="160" height="30" width="0"><animate attributeName="width" values="0;0;520;520" keyTimes="0;.36;.44;1" dur="14s" repeatCount="indefinite"/></rect></clipPath>
   </defs>
+
   <g clip-path="url(#tela)">
-  <rect width="1200" height="300" fill="#050807"/>
-  <g font-family="Consolas, 'Courier New', monospace" font-size="16" fill="url(#fade)" opacity=".5">
-    <text x="30"   y="-200">0<tspan x="30" dy="20">1</tspan><tspan x="30" dy="20">ア</tspan><tspan x="30" dy="20">7</tspan><tspan x="30" dy="20">ﾘ</tspan><tspan x="30" dy="20">0</tspan><tspan x="30" dy="20">1</tspan><tspan x="30" dy="20">ｶ</tspan><tspan x="30" dy="20">9</tspan><tspan x="30" dy="20">1</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 560" dur="4s" repeatCount="indefinite"/></text>
-    <text x="140"  y="-260">ﾈ<tspan x="140" dy="20">1</tspan><tspan x="140" dy="20">0</tspan><tspan x="140" dy="20">ｼ</tspan><tspan x="140" dy="20">4</tspan><tspan x="140" dy="20">1</tspan><tspan x="140" dy="20">ﾂ</tspan><tspan x="140" dy="20">0</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 600" dur="5.5s" repeatCount="indefinite"/></text>
-    <text x="260"  y="-180">1<tspan x="260" dy="20">ﾊ</tspan><tspan x="260" dy="20">0</tspan><tspan x="260" dy="20">3</tspan><tspan x="260" dy="20">ｦ</tspan><tspan x="260" dy="20">1</tspan><tspan x="260" dy="20">8</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 520" dur="3.6s" repeatCount="indefinite"/></text>
-    <text x="900"  y="-240">0<tspan x="900" dy="20">ﾐ</tspan><tspan x="900" dy="20">1</tspan><tspan x="900" dy="20">ﾓ</tspan><tspan x="900" dy="20">5</tspan><tspan x="900" dy="20">0</tspan><tspan x="900" dy="20">ﾀ</tspan><tspan x="900" dy="20">1</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 580" dur="4.8s" repeatCount="indefinite"/></text>
-    <text x="1020" y="-200">ｴ<tspan x="1020" dy="20">0</tspan><tspan x="1020" dy="20">1</tspan><tspan x="1020" dy="20">2</tspan><tspan x="1020" dy="20">ﾗ</tspan><tspan x="1020" dy="20">1</tspan><tspan x="1020" dy="20">0</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 560" dur="3.9s" repeatCount="indefinite"/></text>
-    <text x="1130" y="-280">1<tspan x="1130" dy="20">ﾅ</tspan><tspan x="1130" dy="20">0</tspan><tspan x="1130" dy="20">6</tspan><tspan x="1130" dy="20">ﾋ</tspan><tspan x="1130" dy="20">1</tspan><tspan x="1130" dy="20">0</tspan><tspan x="1130" dy="20">ｷ</tspan><animateTransform attributeName="transform" type="translate" from="0 0" to="0 640" dur="6s" repeatCount="indefinite"/></text>
+  <rect width="1200" height="400" fill="#030605"/>
+  <rect width="1200" height="400" fill="url(#grade)" opacity=".6"/>
+  <rect width="1200" height="400" fill="url(#luz)"/>
+
+  <!-- 1. terminal se escrevendo -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="17">
+    <text x="40" y="62" fill="#3fbf8a" clip-path="url(#digita1)">$ ssh operador@node7 --stealth</text>
+    <text x="40" y="92" fill="#3fbf8a" clip-path="url(#digita2)">[ok] canal criptografado · rastro: nenhum</text>
+    <text x="40" y="122" fill="#3fbf8a" clip-path="url(#digita3)">[..] carregando arsenal: 13 módulos</text>
+    <text x="40" y="152" fill="#3fbf8a" clip-path="url(#digita4)">[ok] economia: 250.000 → 72.000 tokens (-68%)</text>
+    <text x="40" y="182" fill="#00ff9c" clip-path="url(#digita5)">[!!] renderizando operador...</text>
+    <rect x="40" y="194" width="10" height="18" fill="#00ff9c" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;1;0;1;0" keyTimes="0;.44;.47;.5;.53;.56;.59;1" dur="14s" repeatCount="indefinite"/>
+    </rect>
   </g>
-  <g font-family="Consolas, 'Courier New', monospace" text-anchor="middle" filter="url(#glow)">
-    <text x="603" y="152" font-size="92" font-weight="700" fill="#ff2e63" opacity=".55" letter-spacing="14">TREZFNTJ
-      <animate attributeName="x" values="603;600;606;603;603" keyTimes="0;.02;.04;.06;1" dur="3s" repeatCount="indefinite"/></text>
-    <text x="597" y="152" font-size="92" font-weight="700" fill="#08f7fe" opacity=".55" letter-spacing="14">TREZFNTJ
-      <animate attributeName="x" values="597;601;594;597;597" keyTimes="0;.02;.04;.06;1" dur="3s" repeatCount="indefinite"/></text>
-    <text x="600" y="152" font-size="92" font-weight="700" fill="#e8fff5" letter-spacing="14">TREZFNTJ</text>
+
+  <!-- 2. operador encapuzado, cabeça baixa, rosto nunca aparece -->
+  <g transform="translate(-40 0)">
+    <!-- traço sendo desenhado -->
+    <path d="M790 400 C800 330 845 298 884 288 C872 238 884 168 946 138 C1010 112 1064 158 1072 222 C1077 262 1062 286 1052 296 C1094 306 1134 342 1146 400"
+          fill="none" stroke="#00ff9c" stroke-width="2.5" filter="url(#brilho)" stroke-dasharray="1100" stroke-dashoffset="1100">
+      <animate attributeName="stroke-dashoffset" values="1100;1100;0;0" keyTimes="0;.3;.52;1" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;.35;.35" keyTimes="0;.6;.7;1" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <!-- corpo preenche depois do traço -->
+    <path d="M790 400 C800 330 845 298 884 288 C872 238 884 168 946 138 C1010 112 1064 158 1072 222 C1077 262 1062 286 1052 296 C1094 306 1134 342 1146 400 Z"
+          fill="url(#corpo)" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.5;.6;1" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <!-- costura do capuz e cordões -->
+    <path d="M884 288 C930 300 1010 304 1052 296" fill="none" stroke="#00ff9c" stroke-width="1.2" opacity="0">
+      <animate attributeName="opacity" values="0;0;.45;.45" keyTimes="0;.55;.62;1" dur="14s" repeatCount="indefinite"/></path>
+    <path d="M940 300 L934 352 M985 302 L990 356" stroke="#00ff9c" stroke-width="1.5" opacity="0">
+      <animate attributeName="opacity" values="0;0;.5;.5" keyTimes="0;.57;.64;1" dur="14s" repeatCount="indefinite"/></path>
+    <!-- abertura do capuz: só escuridão -->
+    <path d="M902 252 C912 206 952 184 986 198 C1003 230 988 270 952 286 C924 292 902 278 902 252 Z" fill="#000" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.52;.6;1" dur="14s" repeatCount="indefinite"/></path>
+    <path d="M902 252 C912 206 952 184 986 198" fill="none" stroke="#00ff9c" stroke-width="1" opacity="0">
+      <animate attributeName="opacity" values="0;0;.6;.6" keyTimes="0;.56;.62;1" dur="14s" repeatCount="indefinite"/></path>
+    <!-- reflexo de tela no escuro do capuz -->
+    <rect x="930" y="262" width="30" height="2" fill="#00ff9c" opacity="0">
+      <animate attributeName="opacity" values="0;0;.0;.7;.2;.7;0" keyTimes="0;.6;.7;.75;.85;.92;1" dur="14s" repeatCount="indefinite"/></rect>
+    <!-- partículas de dados subindo do corpo -->
+    <g fill="#00ff9c" font-family="Consolas, monospace" font-size="12" opacity=".55">
+      <text x="860" y="380">1<animate attributeName="y" values="380;300" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="3s" repeatCount="indefinite"/></text>
+      <text x="1110" y="390">0<animate attributeName="y" values="390;290" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="4s" repeatCount="indefinite"/></text>
+      <text x="1000" y="395">1<animate attributeName="y" values="395;320" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="2.6s" repeatCount="indefinite"/></text>
+      <text x="900" y="398">0<animate attributeName="y" values="398;310" dur="3.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="3.4s" repeatCount="indefinite"/></text>
+    </g>
   </g>
-  <g font-family="Consolas, 'Courier New', monospace" font-size="20" fill="#00ff9c">
-    <text x="600" y="215" text-anchor="middle" opacity="0">&gt; acesso concedido. as máquinas não param._
-      <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.15;.2;1" dur="6s" repeatCount="indefinite"/></text>
+
+  <!-- 3. nome com glitch -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="84" font-weight="700" letter-spacing="12" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;.2;1;1" keyTimes="0;.62;.65;.67;.69;1" dur="14s" repeatCount="indefinite"/>
+    <text x="43" y="300" fill="#ff2e63" opacity=".6">TREZFNTJ<animate attributeName="x" values="43;37;49;43;43" keyTimes="0;.02;.04;.06;1" dur="2.5s" repeatCount="indefinite"/></text>
+    <text x="37" y="300" fill="#08f7fe" opacity=".6">TREZFNTJ<animate attributeName="x" values="37;42;31;37;37" keyTimes="0;.02;.04;.06;1" dur="2.5s" repeatCount="indefinite"/></text>
+    <text x="40" y="300" fill="#e8fff5" filter="url(#brilho)">TREZFNTJ</text>
   </g>
-  <text x="24" y="282" font-family="Consolas, monospace" font-size="13" fill="#2f6b52">SYS://UNIVERSE  ·  NODE 7  ·  ENCRYPTED</text>
-  <circle cx="1166" cy="278" r="5" fill="#00ff9c"><animate attributeName="opacity" values="1;.15;1" dur="1.4s" repeatCount="indefinite"/></circle>
-  <rect width="1200" height="300" fill="url(#scan)"/>
-  <rect y="-40" width="1200" height="40" fill="#00ff9c" opacity=".05"><animate attributeName="y" from="-40" to="300" dur="5s" repeatCount="indefinite"/></rect>
+  <text x="42" y="336" font-family="Consolas, monospace" font-size="18" fill="#00ff9c" opacity="0">&gt; ninguém sabe quem roda as máquinas._
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.7;.74;1" dur="14s" repeatCount="indefinite"/></text>
+
+  <!-- rodapé vivo: a automação reescreve esta linha a cada 6 h -->
+  <text x="40" y="382" font-family="Consolas, monospace" font-size="12" fill="#2f6b52" id="sinal">SYS://UNIVERSE · NODE 7 · ÚLTIMO SINAL: 30/11 10:56 BRT</text>
+  <circle cx="1170" cy="378" r="5" fill="#00ff9c"><animate attributeName="opacity" values="1;.15;1" dur="1.4s" repeatCount="indefinite"/></circle>
+
+  <rect width="1200" height="400" fill="url(#scan)"/>
+  <rect y="-60" width="1200" height="60" fill="#00ff9c" opacity=".04"><animate attributeName="y" from="-60" to="400" dur="5s" repeatCount="indefinite"/></rect>
   </g>
 </svg>
