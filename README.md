@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="TREZFNTJ" width="100%"></p>
+<p align="center"><img src="assets/umbra.svg" alt="TREZFNTJ" width="100%"></p>
 
 ```console
 $ whoami
