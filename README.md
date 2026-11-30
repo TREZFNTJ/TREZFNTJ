@@ -8,7 +8,7 @@ $ cat /etc/motd
 ninguém sabe quem roda as máquinas. só que elas não param.
 
 $ ls ~/arsenal
-dev-diario  economia-ultra  maratona  perfeicao  memoria-sessao
+turno  dev-diario  economia-ultra  maratona  perfeicao  memoria-sessao
 code-omega  apex  token-saver  web-design  sales-engine  ...
 
 $ ./medir --leitura nota_70kb.md
@@ -35,6 +35,7 @@ $ ./pulso
 | `dev-diario` | 30 comandos pra quem programa. caça chave vazada antes do push: AWS, Stripe, Mercado Pago, Telegram, Discord e mais. |
 | `economia-ultra` | mede onde cada token vai e corta o desperdício. -68% medido. |
 | `maratona` | trabalha horas sem parar: faz, testa, revisa, prova. |
+| `turno` | faz a sua lista, uma tarefa por vez, e só aceita com prova. primeira versão. |
 | `perfeicao` | melhora sozinho até o platô. decide com Monte Carlo. |
 | `memoria-sessao` | lembra do que foi dito na sessão passada. |
 | `code-omega` | programa de ponta a ponta com checkpoint e evidência. |

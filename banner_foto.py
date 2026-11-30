@@ -17,7 +17,7 @@ o = ['<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/199
 <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.2" fill="#000" opacity=".18"/></pattern>
 <clipPath id="tela"><rect width="1200" height="400" rx="14"/></clipPath>''']
 linhas = [("$ ssh ronin@templo --stealth", "#f3c9d4"), ("[ok] canal criptografado · rastro: nenhum", "#f3c9d4"),
-          ("[..] carregando arsenal: 15 módulos", "#f3c9d4"), ("[ok] economia: 250.000 → 72.000 tokens (-68%)", "#f3c9d4"),
+          ("[..] carregando arsenal: 16 módulos", "#f3c9d4"), ("[ok] economia: 250.000 → 72.000 tokens (-68%)", "#f3c9d4"),
           ("[!!] a lâmina está pronta.", "#ff5c8a")]
 for i in range(5):
     t0, t1 = .02 + i * .07, .08 + i * .07
