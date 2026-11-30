@@ -23,8 +23,8 @@ operando 24/7. sem dormir. sem pedir licença.
 <!--PULSO-->
 ```console
 $ ./pulso
-[30/11 10:50 BRT] cache quente. tokens sob controle.
-último sinal: 2026-11-30 10:50  ·  uptime: contínuo
+[30/11 10:56 BRT] checkpoint gravado. memória intacta.
+último sinal: 2026-11-30 10:56  ·  uptime: contínuo
 ```
 <!--/PULSO-->
 
