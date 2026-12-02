@@ -23,8 +23,8 @@ operando 24/7. sem dormir. sem pedir licença.
 <!--PULSO-->
 ```console
 $ ./pulso
-[01/12 05:33 BRT] checkpoint gravado. memória intacta.
-último sinal: 2026-12-01 05:33  ·  uptime: contínuo
+[02/12 07:56 BRT] checkpoint gravado. memória intacta.
+último sinal: 2026-12-02 07:56  ·  uptime: contínuo
 ```
 <!--/PULSO-->
 
