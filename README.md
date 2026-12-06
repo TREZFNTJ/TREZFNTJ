@@ -23,8 +23,8 @@ operando 24/7. sem dormir. sem pedir licença.
 <!--PULSO-->
 ```console
 $ ./pulso
-[06/12 04:37 BRT] sinal estável. canal criptografado.
-último sinal: 2026-12-06 04:37  ·  uptime: contínuo
+[06/12 17:33 BRT] checkpoint gravado. memória intacta.
+último sinal: 2026-12-06 17:33  ·  uptime: contínuo
 ```
 <!--/PULSO-->
 
