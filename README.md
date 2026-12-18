@@ -23,8 +23,8 @@ operando 24/7. sem dormir. sem pedir licença.
 <!--PULSO-->
 ```console
 $ ./pulso
-[18/12 09:48 BRT] sinal estável. canal criptografado.
-último sinal: 2026-12-18 09:48  ·  uptime: contínuo
+[18/12 19:00 BRT] sinal estável. canal criptografado.
+último sinal: 2026-12-18 19:00  ·  uptime: contínuo
 ```
 <!--/PULSO-->
 
