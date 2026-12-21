@@ -23,8 +23,8 @@ operando 24/7. sem dormir. sem pedir licença.
 <!--PULSO-->
 ```console
 $ ./pulso
-[20/12 18:38 BRT] maratona rodando. 0 tarefas sem prova.
-último sinal: 2026-12-20 18:38  ·  uptime: contínuo
+[21/12 02:42 BRT] maratona rodando. 0 tarefas sem prova.
+último sinal: 2026-12-21 02:42  ·  uptime: contínuo
 ```
 <!--/PULSO-->
 
