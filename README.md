@@ -23,8 +23,8 @@ operando 24/7. sem dormir. sem pedir licença.
 <!--PULSO-->
 ```console
 $ ./pulso
-[23/12 19:58 BRT] varredura concluída. nenhuma chave vazada.
-último sinal: 2026-12-23 19:58  ·  uptime: contínuo
+[24/12 03:08 BRT] cache quente. tokens sob controle.
+último sinal: 2026-12-24 03:08  ·  uptime: contínuo
 ```
 <!--/PULSO-->
 
