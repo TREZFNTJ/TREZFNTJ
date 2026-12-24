@@ -23,8 +23,8 @@ operando 24/7. sem dormir. sem pedir licença.
 <!--PULSO-->
 ```console
 $ ./pulso
-[24/12 10:55 BRT] cache quente. tokens sob controle.
-último sinal: 2026-12-24 10:55  ·  uptime: contínuo
+[24/12 19:57 BRT] maratona rodando. 0 tarefas sem prova.
+último sinal: 2026-12-24 19:57  ·  uptime: contínuo
 ```
 <!--/PULSO-->
 
