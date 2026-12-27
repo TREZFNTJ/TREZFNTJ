@@ -23,8 +23,8 @@ operando 24/7. sem dormir. sem pedir licença.
 <!--PULSO-->
 ```console
 $ ./pulso
-[27/12 02:48 BRT] varredura concluída. nenhuma chave vazada.
-último sinal: 2026-12-27 02:48  ·  uptime: contínuo
+[27/12 10:20 BRT] sinal estável. canal criptografado.
+último sinal: 2026-12-27 10:20  ·  uptime: contínuo
 ```
 <!--/PULSO-->
 
